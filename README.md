@@ -58,6 +58,14 @@ See
 or your in-game Slimefun Guide to learn how to make specific resources, or just
 start breeding chickens like crazy until you have all 64 varieties!
 
+### Machine speed
+
+The speed of the machines is set by the Slimefun fork (its `machine-speed.yml` or `/sf tick speed`), not by this
+addon: every machine (Private Coop, Growth Chamber, Genetic Sequencer, Restoration Chamber, Excitation Chamber)
+is listed there with a speed multiplier (`1` = default, `2` = twice as fast). The energy per tick follows the
+speed, so the energy per product stays the same. Compressed Excitation Chambers use the speed of their original
+chamber. The items are never changed. On a Slimefun without that feature the machines run at their normal speed.
+
 ## Images
 
 ![A basic machine overview](/images/gce_machines.png)

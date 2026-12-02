@@ -43,12 +43,42 @@ public class CompressedExcitationChamber extends ExcitationChamber {
     private static final int EGG_MAX_STACK = 16;
 
     private final int multiplier;
+    private final String speedId;
 
+    /**
+     * @param speedId The id of the original chamber, its speed (machine-speed.yml of the Slimefun fork) is used.
+     */
     @ParametersAreNonnullByDefault
     public CompressedExcitationChamber(ItemGroup itemGroup, SlimefunItemStack item, RecipeType recipeType,
-                                       ItemStack[] recipe, int multiplier) {
+                                       ItemStack[] recipe, int multiplier, String speedId) {
         super(itemGroup, item, recipeType, recipe);
         this.multiplier = multiplier;
+        this.speedId = speedId;
+    }
+
+    // The methods below only exist in the Slimefun fork with machine-speed.yml (no @Override, so the addon
+    // still compiles against the plain Slimefun API): a compressed chamber follows its original chamber.
+
+    /**
+     * The id used for machine-speed.yml: the original chamber.
+     */
+    @Nonnull
+    public String getSpeedId() {
+        return speedId;
+    }
+
+    /**
+     * Compressed chambers are not listed in machine-speed.yml, they use the speed of the original chamber.
+     */
+    public boolean hasSpeedMultiplier() {
+        return false;
+    }
+
+    /**
+     * Only the chickens being processed consume energy, the speed scales that amount.
+     */
+    protected long getOperationEnergy(@Nonnull CraftingOperation operation) {
+        return (long) getEnergyConsumption() * getUnits(operation);
     }
 
     public int getMultiplier() {

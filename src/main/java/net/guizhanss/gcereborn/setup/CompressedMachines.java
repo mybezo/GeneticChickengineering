@@ -97,7 +97,7 @@ public final class CompressedMachines {
                     : Groups.COMPRESSED_HIDDEN;
                 SlimefunItemStack item = createItemStack(chamber, multiplier);
 
-                new CompressedExcitationChamber(group, item, RecipeType.COMPRESSOR, recipe, multiplier)
+                new CompressedExcitationChamber(group, item, RecipeType.COMPRESSOR, recipe, multiplier, chamber.getId())
                     .setCapacity(scale(chamber.getCapacity(), multiplier))
                     .setEnergyConsumption(chamber.getEnergyConsumption())
                     .setProcessingSpeed(chamber.getSpeed())
