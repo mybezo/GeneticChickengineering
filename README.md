@@ -6,7 +6,12 @@ Rewritten by ybw0014.
 
 ## Download
 
-Download from:
+Download the latest build of this fork from the
+[Actions tab](https://github.com/mybezo/GeneticChickengineering/actions/workflows/build.yml): open a run and download
+the **GeneticChickengineering-Reborn** artifact. It is made for the
+[mybezo Slimefun edition](https://github.com/mybezo/Slimefun4-Gugu).
+
+Original builds (without the machine speed support):
 
 - [Blob builds](https://blob.build/project/GeneticChickengineering-Reborn)
 - [Guizhan Builds![Build Status](https://builds.guizhanss.com/ybw0014/GeneticChickengineering-Reborn/master/badge.svg)](https://builds.guizhanss.com/ybw0014/GeneticChickengineering-Reborn/master)
@@ -21,7 +26,7 @@ of genetics to determine chicken progression (meaning you may want to brush up
 on [Punnett squares](https://en.wikipedia.org/wiki/Punnett_square)).
 
 This is a mid- to late-game addon for
-[Slimefun](https://github.com/Slimefun/Slimefun4). Furthermore, it uses
+[Slimefun](https://github.com/mybezo/Slimefun4-Gugu) (the mybezo edition). Furthermore, it uses
 Paper-specific API calls, and as such will not work on Spigot servers.
 
 ## Plugin Basics
@@ -60,7 +65,7 @@ start breeding chickens like crazy until you have all 64 varieties!
 
 ### Machine speed
 
-The speed of the machines is set by the Slimefun fork (its `machine-speed.yml` or `/sf tick speed`), not by this
+The speed of the machines is set by the [mybezo Slimefun edition](https://github.com/mybezo/Slimefun4-Gugu) (its `machine-speed.yml` or `/sf tick speed`), not by this
 addon: every machine (Private Coop, Growth Chamber, Genetic Sequencer, Restoration Chamber, Excitation Chamber)
 is listed there with a speed multiplier (`1` = default, `2` = twice as fast). The energy per tick follows the
 speed, so the energy per product stays the same. Compressed Excitation Chambers use the speed of their original
